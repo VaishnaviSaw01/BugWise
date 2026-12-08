@@ -88,11 +88,11 @@ cd bugwise
 ```
 ### 2️⃣ Configure API Keys
 ```
-Create a .env file and add:
+Copy config.example.js to config.js and fill in your keys:
 
-JUDGE0_API_KEY=your_key_here
-GEMINI_API_KEY=your_key_here
+cp config.example.js config.js
 ```
+config.js is gitignored, so your keys never get committed.
 
 ### 3️⃣ Run the Application
 ```
