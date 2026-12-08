@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const geminiKey = "AIzaSyAqJG7difoUuRe64Hg-UfWb-gUOm5vAHAQ";
+  const { GEMINI_API_KEY: geminiKey, JUDGE0_API_KEY: judge0Key } = window.BUGWISE_CONFIG || {};
 
   document.getElementById('fileInput').addEventListener('change', function () {
     const file = this.files[0];
@@ -90,7 +90,7 @@ async function runCode() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-RapidAPI-Key': '0aafbf30c9msh7d566665c65764cp11a289jsndc1e2999c744',
+        'X-RapidAPI-Key': judge0Key,
         'X-RapidAPI-Host': 'judge0-ce.p.rapidapi.com'
       },
       body: JSON.stringify({
